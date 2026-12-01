@@ -1,6 +1,11 @@
 # Anthropic on AWS — news tracker
 
 
+## 2026-12-01
+
+- [Reintroducing AWS Amplify for web apps that go live in under a minute](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/) — *AWS What's New* (Mon, 30 Nov 2026 08:00:00 GMT)
+- [Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models](https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/) — *AWS What's New* (Sun, 29 Nov 2026 18:56:00 GMT)
+
 ## 2026-11-30
 
 - [AWS Transform for mainframe introduces a modernization build agent (preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/) — *AWS What's New* (Sun, 29 Nov 2026 08:00:00 GMT)
