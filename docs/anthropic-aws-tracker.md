@@ -1,6 +1,10 @@
 # Anthropic on AWS — news tracker
 
 
+## 2026-12-09
+
+- [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) — *AWS Machine Learning Blog* (Tue, 08 Dec 2026 19:52:51 +0000)
+
 ## 2026-12-08
 
 - [Introducing the new Amazon Bedrock console](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/) — *AWS What's New* (Mon, 07 Dec 2026 15:43:00 GMT)
