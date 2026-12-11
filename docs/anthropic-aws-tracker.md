@@ -1,6 +1,10 @@
 # Anthropic on AWS — news tracker
 
 
+## 2026-12-11
+
+- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/) — *AWS What's New* (Thu, 10 Dec 2026 17:07:00 GMT)
+
 ## 2026-12-09
 
 - [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) — *AWS Machine Learning Blog* (Tue, 08 Dec 2026 19:52:51 +0000)
